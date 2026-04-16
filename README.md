@@ -17,21 +17,19 @@ An intelligent book recommendation system that understands your queries using Hu
 
 ## Demo
 
-👉 [Check it out on Hugging Face] (https://huggingface.co/spaces/Arnav2211/Book-Recommender)
-
 ---
 
 ## 🛠️ Tech Stack
 
-| Tool/Library             | Purpose                                       |
-|--------------------------|-----------------------------------------------|
-| `sentence-transformers`  | For semantic embeddings of book descriptions  |
-| `transformers`           | Emotion classification using fine-tuned model |
-| `langchain`              | Text loading and preprocessing                |
-| `ChromaDB`               | Local vector similarity database              |
-| `Gradio`                 | Web interface for user interaction            |
-| `dotenv`                 | Manage secrets like HuggingFace token         |
-| `Pandas & NumPy`         | Data preprocessing and manipulation           |
+| Tool/Library            | Purpose                                       |
+| ----------------------- | --------------------------------------------- |
+| `sentence-transformers` | For semantic embeddings of book descriptions  |
+| `transformers`          | Emotion classification using fine-tuned model |
+| `langchain`             | Text loading and preprocessing                |
+| `ChromaDB`              | Local vector similarity database              |
+| `Gradio`                | Web interface for user interaction            |
+| `dotenv`                | Manage secrets like HuggingFace token         |
+| `Pandas & NumPy`        | Data preprocessing and manipulation           |
 
 ---
 
